@@ -6,27 +6,27 @@
 	<dict>
 		<key>Info.plist</key>
 		<data>
-		xT8YrUF9DsMcnJt7gd8CDb0DiOw=
+		8i9iDrG6RTnv3MHads3ZJjkdwe8=
 		</data>
 		<key>Modules/BlueStackAppLovinAdapter.swiftmodule/arm64-apple-ios.abi.json</key>
 		<data>
-		Mtqa8z3Ig5iitlhz5EoVp+Nv1/I=
+		Wszr1Sakn0ZD+gxoH8GMCUaouMg=
 		</data>
 		<key>Modules/BlueStackAppLovinAdapter.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		L+RgI6W1SO3fa+ANWB1FSVMgOTY=
+		vG0iMIkWcURBY6wnSkSA7KKhm2M=
 		</data>
 		<key>Modules/BlueStackAppLovinAdapter.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		0WaXVh7aGP9+ZnMRjoaPBcQVjAw=
+		MgFZLzTJQcmA9ocrpNYC5HLZwIs=
 		</data>
 		<key>Modules/BlueStackAppLovinAdapter.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		L+RgI6W1SO3fa+ANWB1FSVMgOTY=
+		vG0iMIkWcURBY6wnSkSA7KKhm2M=
 		</data>
 		<key>Modules/BlueStackAppLovinAdapter.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<data>
-		csGisVDf/kmfRvPtTNeKnjy+JH0=
+		maYyRZJAxECZGnRzXsZnx9h4060=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -35,55 +35,55 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			Mtqa8z3Ig5iitlhz5EoVp+Nv1/I=
+			Wszr1Sakn0ZD+gxoH8GMCUaouMg=
 			</data>
 			<key>hash2</key>
 			<data>
-			CEPRnI41yHkKlm1482tOjCB6fE4CfvHpkYhnGYXf6g8=
+			mg/R4Qomo6g30LSyl9gZR/XjOuGq20TpMRNpgLIpG44=
 			</data>
 		</dict>
 		<key>Modules/BlueStackAppLovinAdapter.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			L+RgI6W1SO3fa+ANWB1FSVMgOTY=
+			vG0iMIkWcURBY6wnSkSA7KKhm2M=
 			</data>
 			<key>hash2</key>
 			<data>
-			wKh0m8I67M/PizTaETktuEDV+USiFQ18iARqzO3MAq4=
+			NTypCgdpR/vBY5C0HkStaMvQRCeozwvbnd6FzsVLNt4=
 			</data>
 		</dict>
 		<key>Modules/BlueStackAppLovinAdapter.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			0WaXVh7aGP9+ZnMRjoaPBcQVjAw=
+			MgFZLzTJQcmA9ocrpNYC5HLZwIs=
 			</data>
 			<key>hash2</key>
 			<data>
-			QbKJgJqUnQ090urNT6odSLD8HcgGdtwiiLbo36aYbt8=
+			pdTpD/uHE/87te6waz7W9GcLbdLBsEXTgXam4WGALVg=
 			</data>
 		</dict>
 		<key>Modules/BlueStackAppLovinAdapter.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			L+RgI6W1SO3fa+ANWB1FSVMgOTY=
+			vG0iMIkWcURBY6wnSkSA7KKhm2M=
 			</data>
 			<key>hash2</key>
 			<data>
-			wKh0m8I67M/PizTaETktuEDV+USiFQ18iARqzO3MAq4=
+			NTypCgdpR/vBY5C0HkStaMvQRCeozwvbnd6FzsVLNt4=
 			</data>
 		</dict>
 		<key>Modules/BlueStackAppLovinAdapter.swiftmodule/arm64-apple-ios.swiftmodule</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			csGisVDf/kmfRvPtTNeKnjy+JH0=
+			maYyRZJAxECZGnRzXsZnx9h4060=
 			</data>
 			<key>hash2</key>
 			<data>
-			QPqBCZce+b+EMbL4lPiNKq+x1cIdeW7i9o/ztI1QV7I=
+			cnrrInNuOZ3dMewt5YSPwMNYCKbhQ84NiUqRj0nK8oo=
 			</data>
 		</dict>
 	</dict>
